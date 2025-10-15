@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <title>Mario karting</title>
+  </head>
+  <body class="roboto">
+    <div class="menu montserrat">
+      <img src="images/logo_blanc.png" alt="logo" id="logo_menu" />
+      <div><a href="index.html">Accueil</a></div>
+      <div><a href="tarif.html">Tarif</a></div>
+      <div><a href="reservation.html">Réservation</a></div>
+      <div><a href="personnages.html">Personnages</a></div>
+      <div><a href="circuits.html">Circuits</a></div>
+      <div><a href="activites.html">Activités</a></div>
+      <div><a href="notreequipe.html">Notre équipe</a></div>
+      <div><a href="connexion.html">Se connecter</a></div>
+      <div><a href="inscription.html">S'inscrire</a></div>
+      <div>
+        <a href="index_ang.html"
+          ><img src="images/anglais.png" alt="drapeau anglais" id="drapeau"
+        /></a>
+      </div>
+    </div>
+
+    <form method="get">
+      <fieldset>
+        <legend>Réservation</legend>
+        <br />
+        <label>Moyen de Paiement :</label>
+        <input type="radio" id="cb" name="p" />
+        <label for="cb">Carte Bancaire</label>
+        <input type="radio" id="paypal" name="p" />
+        <label for="paypal">Paypal</label>
+        <br />
+        <br />
+        <label>Personnage :</label>
+        <select name="perso">
+          <option value="choix">Choisissez un personnage</option>
+          <option value="mario">Mario</option>
+          <option value="luigi">Luigi</option>
+          <option value="peach">Peach</option>
+          <option value="toad">Toad</option>
+          <option value="bowser">Bowser</option>
+          <option value="dk">Donkey Kong</option>
+          <option value="yoshi">Yoshi</option>
+          <option value="wario">Wario</option>
+        </select>
+        <br />
+        <br />
+        <label>Circuits :</label>
+        <select name="circuit">
+          <option value="choix">Choisissez un circuit</option>
+          <option value="Magescq">Magescq (15 février)</option>
+          <option value="lemans">Le Mans (15 mars)</option>
+          <option value="soucy">Soucy (19 avril)</option>
+          <option value="Brignoles">Brignoles (17 mai)</option>
+          <option value="Marcq-en-Barœul">Marcq-en-Barœul (14 juin)</option>
+          <option value="Metz">Metz (15 juillet)</option>
+          <option value="Lyon">Lyon (16 août)</option>
+          <option value="Laval">Laval (20 septembre)</option>
+          <option value="pau">Pau (18 octobre)</option>
+          <option value="lille">Lille (15 novembre)</option>
+        </select>
+        <br />
+        <br />
+        <input type="reset" name="Annuler" value="Annuler" />
+        <input type="submit" name="Reserver" value="Réserver" />
+      </fieldset>
+    </form>
+
+    <footer class="footergris">
+      <img src="images/logo_blanc.png" alt="logo" id="logo_footer" />
+      <div class="contact">
+        <div>
+          <a href="contact.html"><strong>Contact :</strong></a>
+        </div>
+        <p><img src="images/tel.png" alt="telephone" /> 111 222 333</p>
+        <p>
+          <img src="images/mail.png" alt="mail" /> mariokarting@webdesign.com
+        </p>
+        <p><img src="images/facebook.png" alt="facebook" /> Mario_karting</p>
+        <p><img src="images/insta.png" alt="instagram" /> Mario.karting</p>
+      </div>
+
+      <div class="lien_footer">
+        <div><a href="index.html">Accueil</a></div>
+        <div><a href="tarif.html">Tarif</a></div>
+        <div><a href="reservation.html">Reservation</a></div>
+        <div><a href="personnages.html">Personnages</a></div>
+        <div><a href="circuits.html">Circuits</a></div>
+        <div><a href="activites.html">Activités</a></div>
+        <div><a href="notreequipe.html">Notre équipe</a></div>
+        <div><a href="connexion.html">Se connecter</a></div>
+        <div><a href="inscription.html">S'inscrire</a></div>
+      </div>
+    </footer>
+  </body>
+</html>

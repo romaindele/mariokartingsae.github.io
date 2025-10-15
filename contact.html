@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <title>Mario karting</title>
+  </head>
+  <body class="roboto connexion">
+    <div class="menu montserrat">
+      <img src="images/logo_blanc.png" alt="logo" id="logo_menu" />
+      <div><a href="index.html">Accueil</a></div>
+      <div><a href="tarif.html">Tarif</a></div>
+      <div><a href="reservation.html">Réservation</a></div>
+      <div><a href="personnages.html">Personnages</a></div>
+      <div><a href="circuits.html">Circuits</a></div>
+      <div><a href="activites.html">Activités</a></div>
+      <div><a href="notreequipe.html">Notre équipe</a></div>
+      <div><a href="connexion.html">Se connecter</a></div>
+      <div><a href="inscription.html">S'inscrire</a></div>
+      <div>
+        <a href="index_ang.html"
+          ><img src="images/anglais.png" alt="drapeau anglais" id="drapeau"
+        /></a>
+      </div>
+    </div>
+
+    <form method="get">
+      <fieldset>
+        <legend>Contactez-nous</legend>
+
+        <br />
+        <label>Nom :</label>
+        <input type="text" id="nom" value="" required />
+        <br />
+        <label>
+          <input
+            type="checkbox"
+            name="raison_contact"
+            value="Informations générales"
+          />
+          Informations générales
+        </label>
+        <br />
+
+        <label>
+          <input
+            type="checkbox"
+            name="raison_contact"
+            value="Réservation d'un circuit"
+          />
+          Réservation d'un circuit
+        </label>
+        <br />
+
+        <label>
+          <input
+            type="checkbox"
+            name="raison_contact"
+            value="Problème technique"
+          />
+          Problème technique
+        </label>
+        <br />
+
+        <label>
+          <input
+            type="checkbox"
+            name="raison_contact"
+            value="Demande de partenariat"
+          />
+          Demande de partenariat
+        </label>
+        <br />
+
+        <label>
+          <input type="checkbox" name="raison_contact" value="Réclamation" />
+          Réclamation
+        </label>
+        <br />
+
+        <label>
+          <input type="checkbox" name="raison_contact" value="Autre" />
+          Autre
+        </label>
+        <br />
+        <textarea
+          id="message"
+          name="message"
+          rows="4"
+          cols="40"
+          placeholder="Expliquez votre demande ici..."
+        ></textarea>
+        <br />
+        <br />
+        <input type="submit" value="Envoyer" />
+      </fieldset>
+    </form>
+
+    <footer class="footergris">
+      <img src="images/logo_blanc.png" alt="logo" id="logo_footer" />
+      <div class="contact">
+        <div>
+          <a href="contact.html"><strong>Contact :</strong></a>
+        </div>
+        <p><img src="images/tel.png" alt="telephone" /> 111 222 333</p>
+        <p>
+          <img src="images/mail.png" alt="mail" /> mariokarting@webdesign.com
+        </p>
+        <p><img src="images/facebook.png" alt="facebook" /> Mario_karting</p>
+        <p><img src="images/insta.png" alt="instagram" /> Mario.karting</p>
+      </div>
+
+      <div class="lien_footer">
+        <div><a href="index.html">Accueil</a></div>
+        <div><a href="tarif.html">Tarif</a></div>
+        <div><a href="reservation.html">Reservation</a></div>
+        <div><a href="personnages.html">Personnages</a></div>
+        <div><a href="circuits.html">Circuits</a></div>
+        <div><a href="activites.html">Activités</a></div>
+        <div><a href="notreequipe.html">Notre équipe</a></div>
+        <div><a href="connexion.html">Se connecter</a></div>
+        <div><a href="inscription.html">S'inscrire</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
